@@ -1,0 +1,16 @@
+names:
+  0: no_entry
+  1: no_parking
+  2: parking
+  3: slippery_road
+  4: stop              
+nc: 5
+roboflow:
+  license: CC BY 4.0
+  project: indian-traffic-sign-recognition
+  url: https://universe.roboflow.com/traffic-sign-recognition-o9l0s/indian-traffic-sign-recognition/dataset/2
+  version: 2
+  workspace: traffic-sign-recognition-o9l0s
+test: /test/images
+train: /train/images
+val: /valid/images

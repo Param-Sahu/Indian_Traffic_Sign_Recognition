@@ -1,0 +1,3 @@
+# Minimal dependencies required to run test.py
+ultralytics
+opencv-python
