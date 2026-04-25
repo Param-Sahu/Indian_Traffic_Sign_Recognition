@@ -217,9 +217,11 @@ Additional evaluation outputs (confusion matrix, validation predictions, etc.) a
 
 ## TSR_YOLO26n Model Inference Output 
 
-Inference results generated using the fine-tuned [tsr_yolo26n.pt](tsr_yolo26n.pt) model.
+Inference results generated using the fine-tuned [tsr_yolo26n.pt](tsr_yolo26n.pt) model. (GIF Preview)
 
-<video src="results/output.mp4" controls width="600"></video>
+![TSR Output](results/output.gif)
+
+Full video available here: [Download MP4](results/output.mp4)
 
 ## Discussion on Results 
 
