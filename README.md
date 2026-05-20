@@ -21,6 +21,11 @@ See Indian Traffic Sign Recognition Full Project  Report here 👇:
 
 [![View Report](https://img.shields.io/badge/View-Project%20Report-blue)](docs/Indian_Traffic_Sign_Recognition_Report.pdf)
 
+### Watch Demo video
+
+[![Watch the Demo](https://img.shields.io/badge/YouTube-Watch%20Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/C-ZiqcqYyVk?si=IsZdo5rKSDlRjjTD)
+
+
 ---
 
 # Problem Statement
